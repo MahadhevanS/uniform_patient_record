@@ -1,0 +1,6 @@
+[submodule "patient_record_frontend"]
+	path = patient_record_frontend
+	url = https://github.com/MahadhevanS/uniform_patient_record_management_frontend
+[submodule "patient_record_backend"]
+	path = patient_record_backend
+	url = https://github.com/MahadhevanS/uniform_patient_record_management_backend
